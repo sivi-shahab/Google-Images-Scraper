@@ -1,0 +1,5 @@
+{
+  "name": "ImageScraper AI",
+  "description": "An AI-powered image discovery tool that uses Google Search Grounding to find and organize image references based on keywords.",
+  "requestFramePermissions": []
+}
